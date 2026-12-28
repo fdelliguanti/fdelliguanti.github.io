@@ -9,18 +9,8 @@ h4 a {
 
 # Oral
 
-#### Name of Meeting (NoM) City (09/2026)
+#### Future Meeting. Planet Earth (10/2027)
+Fancy Title
+
+#### Future Conference 2027. Planet Earth (08/2027)
 Title of Presentation
-
-#### Name of Conference 2026. City (08/2026)
-Title of Presentation
-
-# Poster
-
-#### Name of Meeting (NoM) City (01/2023)
-Title of Poster 
-
-#### Name of Conference 2026. City (08/2026)
-Title of Poster 
-
-

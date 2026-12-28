@@ -1,7 +1,7 @@
 ---
 title: "Francesco Giuseppe Delli Guanti"
 subtitle: "Mathematical Statistician"
-image: "images/Picture.jpg"
+image: "images/DelliGuanti_picture.png"
 execute: 
   echo: false
   warning: false
@@ -12,23 +12,19 @@ about:
       href: https://github.com/fdelliguanti
     - icon: linkedin
       href: https://www.linkedin.com/in/francesco-delli-guanti-b3237922a/
-    - text: '<i class="ai ai-orcid fa-lg"></i>'
-      href: https://orcid.org/0000-0000-0000-0000
-    - text: '<i class="ai ai-google-scholar fa-lg"></i>'
-      href: https://scholar.google.com/yourname
 ---
 
 ### About
 
 I am a first year PhD student at the chair of Mathematical Statistics at TUM. I am very fortunate to be supervised by [Marie-Christine Düker](https://mariedueker.github.io/).
 
-My research focuses on time series anaylsis with strong focus on high dimnsional setting. My profile is shaped by practical applications.
+My research focuses on time series analysis with strong focus on high dimensional setting. My profile is shaped by practical applications.
 
 [Curriculum Vitae (12/2026)](content/cv/cv.pdf)
 
 ### Interest
 
-* Sparse High Dimensioanl Non-linear Multivariate Time Series Analysis
+* Sparse High Dimensional Non-linear Multivariate Time Series Analysis
 
 * Applications on real-world data, e.g. medical data, motion data, financial data, weather data
 

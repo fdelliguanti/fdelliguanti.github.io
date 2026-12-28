@@ -1,30 +1,37 @@
 [
   {
-    "objectID": "pages/presentations.html",
-    "href": "pages/presentations.html",
-    "title": "Oral",
+    "objectID": "pages/404.html",
+    "href": "pages/404.html",
+    "title": "404 - Page Not Found",
     "section": "",
-    "text": "Oral\n\nName of Meeting (NoM) City (09/2026)\nTitle of Presentation\n\n\nName of Conference 2026. City (08/2026)\nTitle of Presentation\n\n\n\nPoster\n\nName of Meeting (NoM) City (01/2023)\nTitle of Poster\n\n\nName of Conference 2026. City (08/2026)\nTitle of Poster"
-  },
-  {
-    "objectID": "pages/research.html",
-    "href": "pages/research.html",
-    "title": "Publications",
-    "section": "",
-    "text": "Publications\n\nPaper Name\nYour Name, Author 2 Name, Author 3 Name.\nAccepted at Venue\narXiv, presentation, code\n\n\nPublished Paper Name 2\nYour Name, Author 2\n5th conference on Great Statistic (CoGS), 2030.\npaper, presentation, poster, code, notebook"
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Your Name",
-    "section": "",
-    "text": "About\nI am a NUMBER year PhD student at the chair of Mathematical Statistics at TUM. I am very fortunate to be supervised by Mathias Drton and funded through FUNDING.\nBefore, I was [background].\nMy research focuses on [details]. My perspective has been shaped by [work].\nCurriculum Vitae (01/2002)\n\n\nInterest\n\nGraphical Models\nInterest 2\n\n\n\nEducation\n\n(expected winter / 2003) PhD in Mathematical Statistics, Advisor: Mathias Drton, TU Munich, Germany\nMaster [in Mathematics], 2002, University, Country  Visiting Student, 2003 - 2004, University Exchange, Country\nBachelor [in Mathematics], 2000, University, Country\n\n\n\nExperience\n\nInternship / Role, 1998 – 1999, Company, City"
+    "text": "Whoops!\n\nThe requested page does not exist 😔\n\n\n\nReturn to home"
   },
   {
     "objectID": "pages/teaching.html",
     "href": "pages/teaching.html",
     "title": "Teaching Assistant",
     "section": "",
-    "text": "Teaching Assistant\n\nLecture Name 1\nSummer 2001\n\n\nLecture Name 2\nWinter 2002\n\n\n\nMaster Students\n\nTitle of Thesis 1\nStudent Name. Summer 2003\n\n\nTitle of Thesis 2\nStudent Name 2. Winter 2004"
+    "text": "Teaching Assistant\n\nApplied Regression\nWinter 2026"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Francesco Giuseppe Delli Guanti",
+    "section": "",
+    "text": "About\nI am a first year PhD student at the chair of Mathematical Statistics at TUM. I am very fortunate to be supervised by Marie-Christine Düker.\nMy research focuses on time series analysis with strong focus on high dimensional setting. My profile is shaped by practical applications.\nCurriculum Vitae (12/2026)\n\n\nInterest\n\nSparse High Dimensional Non-linear Multivariate Time Series Analysis\nApplications on real-world data, e.g. medical data, motion data, financial data, weather data\n\n\n\nEducation\n\nPhD Candidate in Mathematical Statistics, Advisor: Marie-Christine Düker, TU Munich, Germany\nMaster [in Mathematics], 2023 - 2026, RWTH Aachen, Germany  Visiting Student, Collaboration, 2025 - 2026, University of Freiburg, Germany Visiting Student, Exchange Year, 2023 - 2024, Università di Pisa, Italy\nBachelor [in Mathematics], 2020 - 2023 , RWTH Aachen, Germany\n\n\n\nExperience\n\nResearch Assistant, 2025 - 2026, Change Point Detection based, Chair of Statistics, RWTH Aachen\nResearch Assistant, 2023 - 2025, A Dynamic Software Architecture for Software-defined Vehicles Chair of Embedded Systems, RWTH Aachen"
+  },
+  {
+    "objectID": "pages/research.html",
+    "href": "pages/research.html",
+    "title": "Publications",
+    "section": "",
+    "text": "Publications\n###Coauthority\n\nDetecting change-points of multivariate independent time series using the Wasserstein distance\nAnton Imm (RWTH Aachen), Ansgar Steland (RWTH Aachen), Fabian Mies (TU Delft), Francesco Delli Guanti (TUM)\nAccepted at CMStatistics"
+  },
+  {
+    "objectID": "pages/presentations.html",
+    "href": "pages/presentations.html",
+    "title": "Oral",
+    "section": "",
+    "text": "Oral\n\nFuture Meeting. Planet Earth (10/2027)\nFancy Title\n\n\nFuture Conference 2027. Planet Earth (08/2027)\nTitle of Presentation"
   }
 ]

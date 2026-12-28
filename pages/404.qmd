@@ -14,7 +14,7 @@ source("_common.R")
 
 <br>
 <center>
-<img src="images/404-hippo.png" width=350>
+<img src="../images/404-hippo.png" width=350>
 </center>
 
 # Whoops!
@@ -26,7 +26,7 @@ source("_common.R")
 ```{r}
 icon_link(
     text = "Return to home",
-    url  = "https://your_website.com/"
+    url  = "https://fdelliguanti.github.io/"
 )
 ```
 

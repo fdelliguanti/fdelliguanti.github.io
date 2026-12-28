@@ -1,4 +1,7 @@
 ---
+format:
+  html:
+    include-before-body: _includes/loader.html
 title: "Francesco Giuseppe Delli Guanti"
 subtitle: "Mathematical Statistician"
 image: "images/DelliGuanti_picture.png"

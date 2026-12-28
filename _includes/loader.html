@@ -1,0 +1,116 @@
+<style>
+  #gaussian-loader {
+    position: fixed;
+    inset: 0;
+    z-index: 99999;
+    display: grid;
+    place-items: center;
+    background: #f2f6f9;
+    transition: opacity 350ms ease;
+  }
+
+  #gaussian-loader[hidden] {
+    display: none;
+  }
+
+  #gaussian-loader.finished {
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  #gaussian-loader svg {
+    width: min(80vw, 460px);
+    height: auto;
+  }
+
+  #gaussian-loader path {
+    fill: none;
+    stroke-width: 3;
+    stroke-linecap: round;
+  }
+</style>
+
+<div id="gaussian-loader" role="status" aria-label="Loading website" hidden>
+  <svg viewBox="0 0 600 200" aria-hidden="true">
+    <path stroke="#5480a7"></path>
+    <path stroke="#56a754"></path>
+    <path stroke="#a77b54"></path>
+  </svg>
+</div>
+
+<script>
+(() => {
+  const loader = document.getElementById("gaussian-loader");
+
+  // Respect visitors who prefer reduced motion.
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    loader.remove();
+    return;
+  }
+
+  const curves = [...loader.querySelectorAll("path")];
+  const started = performance.now();
+
+  const minimumDuration = 800; // Milliseconds; use 0 for no added delay.
+  const maximumDuration = 4000;
+  const speed = 0.12;
+  const sigma = 45;
+
+  let frame;
+  let finishing = false;
+
+  function animate(now) {
+    const elapsed = now - started;
+
+    curves.forEach((curve, i) => {
+      const mean = (elapsed * speed + i * 200 + 100) % 600;
+      let path = "";
+
+      for (let x = 0; x <= 600; x += 3) {
+        let height = 0;
+
+        // Repeated copies make the curves wrap smoothly at the edges.
+        for (const shift of [-600, 0, 600]) {
+          const z = (x - mean - shift) / sigma;
+          height += Math.exp(-0.5 * z * z);
+        }
+
+        const y = 165 - 105 * height;
+        path += `${x === 0 ? "M" : "L"}${x},${y.toFixed(2)} `;
+      }
+
+      curve.setAttribute("d", path);
+    });
+
+    frame = requestAnimationFrame(animate);
+  }
+
+  function finish() {
+    if (finishing) return;
+    finishing = true;
+
+    const remaining = Math.max(
+      0,
+      minimumDuration - (performance.now() - started)
+    );
+
+    setTimeout(() => {
+      cancelAnimationFrame(frame);
+      loader.classList.add("finished");
+      setTimeout(() => loader.remove(), 350);
+    }, remaining);
+  }
+
+  loader.hidden = false;
+  frame = requestAnimationFrame(animate);
+
+  if (document.readyState === "complete") {
+    finish();
+  } else {
+    window.addEventListener("load", finish, { once: true });
+  }
+
+  // Reveal the website even if a resource takes too long to load.
+  setTimeout(finish, maximumDuration);
+})();
+</script>

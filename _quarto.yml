@@ -44,9 +44,9 @@ website:
     left: 
       - text: <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/"><img src="images/by-nc-sa.png" alt="CC BY-NC-SA 4.0" style="height:25px; vertical-align:top;"></a> 
     center:
-      - text: "firstname.lastname (at) tum.de"
+      - text: "francesco.delli.guanti(at)tum.de"
     right: 
-      - text: "© 2026 Your Name"
+      - text: "© 2027 Francesco Giuseppe Delli Guanti"
 
 format:
   html:

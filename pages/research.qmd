@@ -9,14 +9,8 @@ h4 a {
 
 # Publications
 
-#### Paper Name
-**Your Name**, Author 2 Name, Author 3 Name. \
-*Accepted at [Venue](https://google.com/)* \
-[arXiv](https://arxiv.org/abs/...), [presentation](./../content/Presentation.pdf), [code](https://doi.org/10.5281/...)
+###Coauthority
 
-#### Published Paper Name 2
-**Your Name**, Author 2 \
-*5th conference on Great Statistic (CoGS), 2030.* \
-[paper](https://link_to_publisher), [presentation](./../content/Presentation.pdf), [poster](./../content/Poster.pdf), [code](https://github.com/yourname/repository), [notebook](https://st-mardi.quarto.pub/gmci/online_notebook)
-
-
+#### Detecting change-points of multivariate independent time series using the Wasserstein distance
+Anton Imm (RWTH Aachen), Ansgar Steland (RWTH Aachen), Fabian Mies (TU Delft), **Francesco Delli Guanti (TUM)**\
+*Accepted at [Venue](https://www.cmstatistics.org/CFECMStatistics2026/index.php)*

@@ -1,7 +1,7 @@
 ---
-title: "Your Name"
+title: "Francesco Giuseppe Delli Guanti"
 subtitle: "Mathematical Statistician"
-image: "images/Picture.png"
+image: "images/Picture.jpg"
 execute: 
   echo: false
   warning: false
@@ -9,9 +9,9 @@ about:
   template: trestles
   links:
     - icon: github
-      href: https://github.com/yourname
+      href: https://github.com/fdelliguanti
     - icon: linkedin
-      href: https://linkedin.com/in/your_linkedin_page
+      href: https://www.linkedin.com/in/francesco-delli-guanti-b3237922a/
     - text: '<i class="ai ai-orcid fa-lg"></i>'
       href: https://orcid.org/0000-0000-0000-0000
     - text: '<i class="ai ai-google-scholar fa-lg"></i>'
@@ -20,29 +20,29 @@ about:
 
 ### About
 
-I am a NUMBER year PhD student at the chair of Mathematical Statistics at TUM. I am very fortunate to be supervised by [Mathias Drton](https://www.math.cit.tum.de/math/personen/professuren/drton-mathias/) and funded through [FUNDING](https://funding_website). 
+I am a first year PhD student at the chair of Mathematical Statistics at TUM. I am very fortunate to be supervised by [Marie-Christine Düker](https://mariedueker.github.io/).
 
-Before, I was [background].
+My research focuses on time series anaylsis with strong focus on high dimnsional setting. My profile is shaped by practical applications.
 
-My research focuses on [details]. My perspective has been shaped by [work].
-
-[Curriculum Vitae (01/2002)](content/cv/cv.pdf)
+[Curriculum Vitae (12/2026)](content/cv/cv.pdf)
 
 ### Interest
 
-* Graphical Models
+* Sparse High Dimensioanl Non-linear Multivariate Time Series Analysis
 
-* Interest 2
+* Applications on real-world data, e.g. medical data, motion data, financial data, weather data
 
 ### Education
 
-* (expected winter / 2003) PhD in Mathematical Statistics, Advisor: Mathias Drton, *TU Munich, Germany*
+* PhD Candidate in Mathematical Statistics, Advisor: Marie-Christine Düker, *TU Munich, Germany*
 
-* Master [in Mathematics], 2002, *University, Country* <br>
-Visiting Student, 2003 - 2004, *University Exchange, Country*
+* Master [in Mathematics], 2023 - 2026, *RWTH Aachen, Germany* <br>
+Visiting Student, Collaboration, 2025 - 2026, *University of Freiburg, Germany*
+Visiting Student, Exchange Year, 2023 - 2024, *Università di Pisa, Italy*
 
-* Bachelor [in Mathematics], 2000, *University, Country*
+* Bachelor [in Mathematics], 2020 - 2023 , *RWTH Aachen, Germany*
 
 ### Experience 
 
-* Internship / Role, 1998 – 1999, *Company, City*
+* Research Assistant, 2025 - 2026, Change Point Detection based, *Chair of Statistics, RWTH Aachen*
+* Research Assistant, 2023 - 2025, A Dynamic Software Architecture for Software-defined Vehicles *Chair of Embedded Systems, RWTH Aachen*

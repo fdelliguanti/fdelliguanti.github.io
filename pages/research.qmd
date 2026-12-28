@@ -9,7 +9,7 @@ h4 a {
 
 # Publications
 
-###Coauthority
+### Coauthority
 
 #### Detecting change-points of multivariate independent time series using the Wasserstein distance
 Anton Imm (RWTH Aachen), Ansgar Steland (RWTH Aachen), Fabian Mies (TU Delft), **Francesco Delli Guanti (TUM)**\
